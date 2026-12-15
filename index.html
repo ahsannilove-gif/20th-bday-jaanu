@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday, Tanisha</title>
+<meta name="claude:search" content="A romantic birthday page for Tanisha from Neel. It has a live counter of the days, hours, minutes and seconds they have been together, sealed envelopes that open to love notes while white lilies fall from the top of the screen. Soft blush pink and cream look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap">
+<style>
+:root{--bg:#fff4f1;--bg2:#fde3e6;--ink:#5a2a3a;--soft:#9a6677;--card:#fffaf8;--line:#f0c9d1;--accent:#d9798f;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1620;--bg2:#3a1f2c;--ink:#fbe6ea;--soft:#d9a9b6;--card:#40222f;--line:#6a3a4c;--accent:#f09bb0}}
+:root[data-theme="dark"]{--bg:#2a1620;--bg2:#3a1f2c;--ink:#fbe6ea;--soft:#d9a9b6;--card:#40222f;--line:#6a3a4c;--accent:#f09bb0}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;text-align:center;min-height:100vh}
+section{max-width:720px;margin:0 auto;padding:48px 20px}
+.script{font-family:"Great Vibes","Brush Script MT",cursive;font-weight:400}
+h1{font-size:clamp(46px,14vw,86px);margin:8px 0;line-height:1.05;color:var(--accent)}
+h2{font-size:clamp(34px,9vw,48px);margin:0 0 6px;color:var(--accent)}
+.sub{color:var(--soft);font-style:italic;margin:0 0 24px}
+.hero{padding-top:72px}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:460px;margin:0 auto}
+.clock div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 4px}
+.clock b{display:block;font-size:clamp(28px,9vw,42px);font-weight:600;font-variant-numeric:tabular-nums}
+.clock span{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;border:6px solid var(--card);box-shadow:0 6px 18px rgba(120,50,70,.18)}
+.gallery img.wide{grid-column:1/-1;aspect-ratio:4/3;object-position:50% 30%}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.env{all:unset;cursor:pointer;position:relative;height:120px;border-radius:14px;background:var(--card);border:1px solid var(--line);box-shadow:0 4px 12px rgba(120,50,70,.14);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;font-size:18px;color:var(--ink)}
+.env:focus-visible{outline:2px solid var(--accent)}
+.env::before{content:"";position:absolute;inset:0;border-radius:14px;background:linear-gradient(160deg,transparent 49%,var(--line) 50%,transparent 52%),linear-gradient(200deg,transparent 49%,var(--line) 50%,transparent 52%);opacity:.7}
+.env i{position:relative;font-style:normal;font-size:30px;color:var(--accent);background:var(--card);border-radius:50%;width:46px;height:46px;line-height:46px;box-shadow:0 0 0 1px var(--line)}
+.env em{position:relative;background:var(--card);padding:0 8px;border-radius:8px;font-style:italic}
+.env.read i{opacity:.45}
+#ov{position:fixed;inset:0;z-index:50;background:rgba(60,20,35,.55);display:none;align-items:center;justify-content:center;padding:20px}
+#ov.on{display:flex}
+.paper{position:relative;width:100%;max-width:460px;max-height:80vh;overflow:auto;background:var(--card);border-radius:20px;padding:32px 26px 24px;box-shadow:0 20px 50px rgba(0,0,0,.35);animation:pop .5s ease}
+.paper h3{margin:0 0 10px;font-size:40px;color:var(--accent)}
+.paper p{margin:0 0 20px;line-height:1.55;white-space:pre-line}
+.paper button{font:inherit;font-size:18px;border:1px solid var(--accent);background:transparent;color:var(--accent);padding:8px 24px;border-radius:999px;cursor:pointer}
+@keyframes pop{from{transform:translateY(24px) scale(.92);opacity:0}to{transform:none;opacity:1}}
+#lilies{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
+.lily{position:absolute;top:0;animation:fall linear forwards;will-change:transform}
+.lily svg{display:block;animation:sway ease-in-out infinite alternate;filter:drop-shadow(0 2px 3px rgba(120,50,70,.25))}
+@keyframes fall{from{transform:translate3d(0,-15vh,0) rotate(0)}to{transform:translate3d(var(--dx),115vh,0) rotate(var(--rot))}}
+@keyframes sway{from{transform:translateX(-14px)}to{transform:translateX(14px)}}
+footer{padding:24px 20px 48px;color:var(--soft);font-style:italic}
+@media (prefers-reduced-motion:reduce){.lily{animation-duration:12s!important}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="sub">for my love</div>
+  <h1 class="script">Happy Birthday,<br>Tanisha</h1>
+  <p class="sub">I made this little corner of the internet just for you.</p>
+</section>
+
+<section>
+  <h2 class="script">Us, so far</h2>
+  <p class="sub">Together since 20 October 2026</p>
+  <div class="clock">
+    <div><b id="d">0</b><span>days</span></div>
+    <div><b id="h">0</b><span>hours</span></div>
+    <div><b id="m">0</b><span>mins</span></div>
+    <div><b id="s">0</b><span>secs</span></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="script">Notes from my heart</h2>
+  <p class="sub">Tap an envelope to open it</p>
+  <div class="cards" id="cards"></div>
+</section>
+
+<footer>Forever yours, Neel</footer>
+
+<div id="ov" role="dialog" aria-modal="true"><div class="paper"><h3 class="script" id="nt"></h3><p id="nb"></p><button id="close">Close</button></div></div>
+<div id="lilies" aria-hidden="true"></div>
+
+<script>
+// ---- Edit these: one object per envelope ----
+var NOTES=[
+ {t:"Happy 20th, Jaanuu",b:"Jaanuu, happy 20th birthday... Well 1st one with me though.. Ager gula te me wasnt there, and it is not my fault.. Tmi khelte ber hoita naa, ber hoile maybe age theke chintam and we would celebrate many more bdays together... But yaaa lobb uuu tanishaaa, u know that..."},
+ {t:"Frens to lovers",b:"Well, the journey from being frens to lovers actually was quiet easy, don u think?? I mean u didnt just said yes to me at first but u didnt also rejected me so i go happi happi that day... And also yaa i should have been asked u out before, then we also would be celebrating our 1st yr anniversary. But jo hota hai acche kiliye hota haii.. U agree, me agree, we together, what more we need. Maybe being closey or being touchy touchy, hehehehehehehe. Woh toh kuch dino baad se hone wale haii.. Be ready cause i told u before, my love language is touchy touchy though we will start slow maybe pinkies first then others... Ehem... Ehem..."},
+ {t:"How we met",b:"U remember, how we first met? Like other than class e first din... But mone ase ata adou? Skl bela dekhsilam.. Ami just enter kossi and i saw a gurl.. Mani tkhn just shocked chilam je aikhane meye cause interacting with a meye was not my subject... But now see... U are the gurl that i wanna be with, u are THE gurl that is my gurl.. U know, actually u wouldn’t know how i feel, having u in my life as my soul gurlfren.. Blteo toh blush kottesii amii🙈"},
+ {t:"Our first meet",b:"U remember our first meet at diy? It was like a smol date.. Like 30min highest... But it felt a lot in those 30min.. Having u this close with me was really a dream come true... Like kmne bhujabo... I wanted to hug u but i couldnt like jkhn current chole gesilo... Then i wanted to hold ur hands.. Like i just wanna touch u then i will be like naaaa she is real.. Ik it sounded kinda weird but yaaa... Looking forward to go to CU..."},
+ {t:"The last one",b:"So, u have read all the previous 4 notes. Hehehehe,, so u really lob me, huh.. Did ever thought like u could ever lob me??😼😼 so i was thinking what should i write in the 5th one.. Then thought maybe why am i not complimenting u yet.. U are truly the most beautiful, cutest gurl i ever saw and that is it... My standard have gone high... Like beauty standard. Doesnt matter how many beautiful things i see, nothing can compare to ur beauty... Ur eyes are like the most attracting feature of ur body.. Though there are many but u know eyes are the only thing that is visible... Others are only for me to see😗.. Hehehehe... Like ur collarbones, maybe ur other moles👀...ehem,,ehem... Beshi dure jacci gaa, lets stay ektu kache... Its just i lobbb uuu and i cant imagine my life without u.. Every single sec i think of u... And lastly happiest 20th birthday to my wifiieee... Stay safe, stay gudd.. Take care of urself untill 20jan cause erpor theke i will take care of u..."}
+];
+// ---- Counter (local time, 20 Oct 2026, 00:00) ----
+var START=new Date(2026,9,20,0,0,0).getTime();
+function tick(){
+  var s=Math.max(0,Math.floor((Date.now()-START)/1000));
+  document.getElementById("d").textContent=Math.floor(s/86400);
+  document.getElementById("h").textContent=Math.floor(s%86400/3600);
+  document.getElementById("m").textContent=Math.floor(s%3600/60);
+  document.getElementById("s").textContent=s%60;
+}
+tick();setInterval(tick,1000);
+// ---- Envelopes ----
+var cards=document.getElementById("cards"),ov=document.getElementById("ov");
+NOTES.forEach(function(n,i){
+  var b=document.createElement("button");b.className="env";
+  b.innerHTML='<i>♥</i><em>'+(i+1)+'</em>';
+  b.setAttribute("aria-label","Open note "+(i+1));
+  b.onclick=function(){
+    document.getElementById("nt").textContent=n.t;
+    document.getElementById("nb").textContent=n.b;
+    ov.classList.add("on");b.classList.add("read");rain();
+  };
+  cards.appendChild(b);
+});
+document.getElementById("close").onclick=function(){ov.classList.remove("on")};
+ov.onclick=function(e){if(e.target===ov)ov.classList.remove("on")};
+// ---- Falling lilies ----
+function lilySVG(size){
+  var p="";
+  for(var a=0;a<360;a+=60){p+='<path d="M50 50 C36 34 38 12 50 4 C62 12 64 34 50 50Z" fill="#fff" stroke="#ecc3cd" stroke-width="1.5" transform="rotate('+a+' 50 50)"/><path d="M50 48 L50 14" stroke="#f3dfe4" stroke-width="1.5" transform="rotate('+a+' 50 50)"/>';}
+  var st="";
+  for(var k=0;k<6;k++){var r=k*60+30,x=50+Math.sin(r*Math.PI/180)*20,y=50-Math.cos(r*Math.PI/180)*20;
+    st+='<line x1="50" y1="50" x2="'+x+'" y2="'+y+'" stroke="#c9a15a" stroke-width="1.4"/><circle cx="'+x+'" cy="'+y+'" r="3" fill="#e9a25b"/>';}
+  return '<svg width="'+size+'" height="'+size+'" viewBox="0 0 100 100">'+p+'<circle cx="50" cy="50" r="5" fill="#cfe3b0"/>'+st+'</svg>';
+}
+function rain(){
+  var box=document.getElementById("lilies");
+  for(var i=0;i<30;i++){
+    var d=document.createElement("div"),sz=26+Math.random()*34;
+    d.className="lily";
+    d.style.left=(Math.random()*100)+"vw";
+    d.style.setProperty("--dx",(Math.random()*80-40)+"px");
+    d.style.setProperty("--rot",(Math.random()*540-270)+"deg");
+    d.style.animationDuration=(5+Math.random()*5)+"s";
+    d.style.animationDelay=(Math.random()*2.5)+"s";
+    d.innerHTML=lilySVG(sz);
+    d.firstChild.style.animationDuration=(1.5+Math.random()*2)+"s";
+    d.addEventListener("animationend",function(e){if(e.target===this)this.remove()});
+    box.appendChild(d);
+  }
+}
+</script>
+</body>
+</html>
